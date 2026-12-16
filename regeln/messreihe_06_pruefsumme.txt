@@ -1,0 +1,2 @@
+messreihe_06_regel.py SHA-256 2301a68a408a67014fb76b38b9edf26570b75c5955dccf27d78695b9b543a316
+vor dem ersten Lauf geschrieben: 2026-12-15T20:40:50

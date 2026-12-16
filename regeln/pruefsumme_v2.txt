@@ -1,0 +1,2 @@
+bvw_regel_v2.py SHA-256 9f2582dea7eae28643086f941be7c1400cc0227ad35e56441886251a6f2a5853
+vor dem ersten Lauf der v2-Zellen geschrieben: 2026-12-16T21:05:08
